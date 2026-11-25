@@ -7,6 +7,11 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://niladribanerjee.in/niladri-banerjee-portrait-square.png</image:loc>
+      <image:title>Niladri Banerjee - Indian Engineer, Roboticist &amp; Founder</image:title>
+      <image:caption>Official square portrait of Niladri Banerjee, Indian Engineer and Roboticist</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://niladribanerjee.in/niladri-banerjee-hero.png</image:loc>
       <image:title>Niladri Banerjee - Software Developer, AI Engineer, Robotics Engineer</image:title>
       <image:caption>Niladri Banerjee - Software Developer, AI Engineer, and Robotics Engineer</image:caption>

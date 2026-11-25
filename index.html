@@ -22,7 +22,7 @@
 
     <!-- Performance & Core Web Vitals Preload -->
     <link rel="preload" as="image" href="/niladri-banerjee-hero.webp" type="image/webp" fetchpriority="high" />
-    <link rel="image_src" href="https://niladribanerjee.in/niladri-banerjee-hero.png" />
+    <link rel="image_src" href="https://niladribanerjee.in/niladri-banerjee-portrait-square.png" />
 
     <!-- Open Graph / Facebook / LinkedIn -->
     <meta property="og:type" content="profile" />
@@ -118,17 +118,33 @@
             "addressRegion": "West Bengal",
             "addressCountry": "IN"
           },
-          "image": {
-            "@type": "ImageObject",
-            "@id": "https://niladribanerjee.in/#personImage",
-            "url": "https://niladribanerjee.in/niladri-banerjee-hero.png",
-            "contentUrl": "https://niladribanerjee.in/niladri-banerjee-hero.png",
-            "caption": "Niladri Banerjee - Electronics, Robotics & AI Engineer",
-            "representativeOfPage": "true",
-            "author": {
-              "@id": "https://niladribanerjee.in/#person"
+          "image": [
+            {
+              "@type": "ImageObject",
+              "@id": "https://niladribanerjee.in/#personPortrait",
+              "url": "https://niladribanerjee.in/niladri-banerjee-portrait-square.png",
+              "contentUrl": "https://niladribanerjee.in/niladri-banerjee-portrait-square.png",
+              "caption": "Niladri Banerjee - Indian Engineer, Roboticist & Founder of Marktech Labs",
+              "width": 1000,
+              "height": 1000,
+              "representativeOfPage": "true",
+              "author": {
+                "@id": "https://niladribanerjee.in/#person"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "@id": "https://niladribanerjee.in/#personHero",
+              "url": "https://niladribanerjee.in/niladri-banerjee-hero.png",
+              "contentUrl": "https://niladribanerjee.in/niladri-banerjee-hero.png",
+              "caption": "Niladri Banerjee - Electronics, Robotics & AI Engineer",
+              "width": 1672,
+              "height": 941,
+              "author": {
+                "@id": "https://niladribanerjee.in/#person"
+              }
             }
-          },
+          ],
           "jobTitle": [
             "Roboticist",
             "Electronics, Robotics & AI Engineer",
@@ -451,7 +467,7 @@
             "@id": "https://niladribanerjee.in/#person"
           },
           "primaryImageOfPage": {
-            "@id": "https://niladribanerjee.in/#personImage"
+            "@id": "https://niladribanerjee.in/#personPortrait"
           }
         }
       ]
