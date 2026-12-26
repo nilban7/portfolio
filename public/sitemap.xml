@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://niladribanerjee.in/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -23,8 +23,8 @@
     </image:image>
     <image:image>
       <image:loc>https://niladribanerjee.in/portfolio.jpg</image:loc>
-      <image:title>Niladri Banerjee</image:title>
-      <image:caption>Niladri Banerjee</image:caption>
+      <image:title>Niladri Banerjee - Indian Engineer, Electronics, Robotics &amp; AI Engineer</image:title>
+      <image:caption>Portrait of Niladri Banerjee, Kolkata-based Indian Electronics, Robotics and AI Engineer and Founder of Marktech Labs</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://niladribanerjee.in/niladri-banerjee-hindustan-metro.jpg</image:loc>
@@ -33,13 +33,23 @@
     </image:image>
     <image:image>
       <image:loc>https://niladribanerjee.in/niladri-banerjee-hoodie-square.png</image:loc>
-      <image:title>Niladri Banerjee - Technology Entrepreneur</image:title>
-      <image:caption>Niladri Banerjee portrait from niladribanerjee.com</image:caption>
+      <image:title>Niladri Banerjee - Indian Engineer &amp; Technology Entrepreneur</image:title>
+      <image:caption>Portrait of Niladri Banerjee, Indian Robotics and AI Engineer and Founder of Marktech Labs</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://niladribanerjee.in/niladri-banerjee-hoodie.png</image:loc>
+      <image:title>Niladri Banerjee - Robotics Engineer &amp; Systems Architect</image:title>
+      <image:caption>Editorial portrait of Niladri Banerjee, Electronics, Robotics and AI Engineer from Kolkata</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://niladribanerjee.in/niladri-banerjee-electronics-lab.jpg</image:loc>
       <image:title>Niladri Banerjee - Electronics, Robotics &amp; AI Engineer at Marktech Labs</image:title>
       <image:caption>Niladri Banerjee at the electronics and robotics workbench</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://niladribanerjee.in/niladri-banerjee-executive.jpg</image:loc>
+      <image:title>Niladri Banerjee - Indian Electronics, Robotics &amp; AI Engineer, Roboticist (Executive Portrait)</image:title>
+      <image:caption>Executive portrait of Niladri Banerjee, Indian engineer, roboticist, and Founder of Marktech Labs in Kolkata</image:caption>
     </image:image>
   </url>
 </urlset>
