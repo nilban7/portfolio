@@ -9,10 +9,9 @@ Niladri Banerjee is a software developer, AI engineer, and robotics researcher c
 - **Founder**, Marktech Labs Kolkata (2024 - Present): Leading development of intelligent AI solutions, embedded systems, and impactful technology products.
 - **Head of Marketing & Public Relations (Lead)**, GDG On-Campus Techno Main Salt Lake (Oct 2025 - Present): Brand presence management, integrated marketing, and technical community leadership.
 
-## Education & Government Credentials
+## Education
 - **Bachelor of Technology (B.Tech) in Electronics & Communication Engineering**, Techno Main Salt Lake, Kolkata (Sep 2023 - Present)
 - **High School (ISC & ICSE, Science)**, St. Xavier's Institution (Apr 2020 - Apr 2023, Passed with A+ grade, Head Boy)
-- **Licensed Amateur Radio Operator (HAM)**: Callsign VU34II, officially licensed by the Wireless Planning & Coordination (WPC) Wing, Ministry of Communications, Government of India.
 
 ## Selected Technical Projects
 - **Autonomous Autobot**: Autonomous obstacle-avoiding and line-following robotic vehicle powered by Arduino and sensor fusion algorithms.
