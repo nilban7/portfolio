@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://niladribanerjee.in/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -50,6 +50,11 @@
       <image:loc>https://niladribanerjee.in/niladri-banerjee-executive.jpg</image:loc>
       <image:title>Niladri Banerjee - Indian Electronics, Robotics &amp; AI Engineer, Roboticist (Executive Portrait)</image:title>
       <image:caption>Executive portrait of Niladri Banerjee, Indian engineer, roboticist, and Founder of Marktech Labs in Kolkata</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://niladribanerjee.in/niladri-banerjee-iim-calcutta.jpg</image:loc>
+      <image:title>Niladri Banerjee - Indian Electronics, Robotics &amp; AI Engineer at IIM Calcutta</image:title>
+      <image:caption>Niladri Banerjee, Indian engineer, roboticist, and Founder of Marktech Labs in Kolkata, photographed at IIM Calcutta</image:caption>
     </image:image>
   </url>
 </urlset>
